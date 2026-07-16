@@ -1,0 +1,26 @@
+Upstream Dependency
+-------------------
+
+Baseline Matching must complete successfully before Tuned Matching.
+
+Dependencies
+
+1. students.csv
+2. jobs.csv
+3. matching.py
+4. evaluation.py
+5. model.py
+
+Failure Handling
+
+- Missing dataset
+- Missing columns
+- Empty dataset
+- Invalid skills
+- Invalid education
+- Model loading failure
+- Unexpected exceptions
+
+Status
+
+SUCCESS

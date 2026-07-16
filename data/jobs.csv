@@ -1,0 +1,9 @@
+job_id,company,role,required_skills,min_experience,education,expected_students
+J001,TCS,Python Developer,"Python,SQL,Git",1,B.Tech,"S001,S006,S010"
+J002,Infosys,Java Developer,"Java,Spring,MySQL",2,B.Tech,"S002,S008"
+J003,Wipro,ML Engineer,"Python,Machine Learning,Scikit-learn",2,B.Tech,"S001,S007"
+J004,Accenture,Frontend Developer,"React,JavaScript,HTML,CSS",1,B.Tech,"S005"
+J005,Cognizant,Data Analyst,"Python,SQL,Excel",1,B.Tech,"S003,S009"
+J006,IBM,Backend Developer,"Python,Flask,SQLite",1,B.Tech,"S006,S010"
+J007,Capgemini,AI Engineer,"Python,Machine Learning,Git",2,B.Tech,"S001,S007"
+J008,HCL,Full Stack Developer,"React,Python,SQL",2,B.Tech,"S001,S005,S010"

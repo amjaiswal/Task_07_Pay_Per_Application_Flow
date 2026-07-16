@@ -1,0 +1,11 @@
+student_id,name,skills,experience,cgpa,education
+S001,Amar,"Python,SQL,Machine Learning,Git",1,8.5,B.Tech
+S002,Rahul,"Java,Spring,MySQL",2,7.9,B.Tech
+S003,Priya,"Python,Pandas,Data Analysis",1,8.8,B.Tech
+S004,Amit,"C++,Python,OpenCV",2,8.1,B.Tech
+S005,Neha,"React,JavaScript,HTML,CSS",1,8.3,B.Tech
+S006,Rohan,"Python,Flask,SQLite",1,7.8,B.Tech
+S007,Sneha,"Machine Learning,Python,Scikit-learn",2,9.0,M.Tech
+S008,Karan,"Java,Python,Docker",3,7.5,B.Tech
+S009,Pooja,"SQL,Power BI,Excel",2,8.4,MCA
+S010,Vikram,"Python,FastAPI,Git,Docker",2,8.7,B.Tech

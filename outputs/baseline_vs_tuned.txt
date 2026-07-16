@@ -1,0 +1,62 @@
+==================================================
+BASELINE VS TUNED MATCHING COMPARISON
+==================================================
+
+Baseline Matching
+-----------------
+Method:
+Skill Overlap
+
+Features Used
+-------------
+- Skills Only
+
+Advantages
+----------
+- Fast
+- Simple
+- Easy to Understand
+
+Limitations
+-----------
+- Ignores Experience
+- Ignores Education
+- Less Accurate
+
+==================================================
+
+Tuned Matching
+--------------
+
+Method
+------
+Weighted Matching
+
+Weights
+-------
+Skills       : 70%
+Experience   : 20%
+Education    : 10%
+
+Advantages
+----------
+- Better Ranking
+- More Accurate
+- Explainable Results
+- Considers Experience
+- Considers Education
+
+==================================================
+
+Performance
+
+Accuracy             : 0.8625
+Precision            : 1.0000
+Recall               : 0.3529
+False Positive Rate  : 0.0000
+
+==================================================
+
+Conclusion
+
+The tuned matching model provides more reliable and explainable recommendations than the baseline skill-overlap approach.

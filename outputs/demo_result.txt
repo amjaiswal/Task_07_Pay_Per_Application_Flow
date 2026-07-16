@@ -1,0 +1,43 @@
+LIVE DEMONSTRATION
+
+=====================================
+
+Student
+
+Amar
+
+Recommended Job
+
+Python Developer
+
+Company
+
+TCS
+
+Match Score
+
+100
+
+Matched Skills
+
+Python
+SQL
+Git
+
+Experience Requirement
+
+Satisfied
+
+Education
+
+Matched
+
+Result
+
+The student is successfully matched with the recommended job using the tuned AI matching system.
+
+=====================================
+
+Demo Status
+
+SUCCESS

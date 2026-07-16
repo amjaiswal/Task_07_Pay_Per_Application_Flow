@@ -1,0 +1,53 @@
+Experiment ID : EXP_001
+
+=====================================
+
+Objective
+
+Improve the baseline job matching system.
+
+=====================================
+
+Dataset
+
+students.csv
+jobs.csv
+
+=====================================
+
+Baseline
+
+Skill Overlap Matching
+
+=====================================
+
+Tuned Model
+
+Weighted Matching
+
+Weights
+
+Skills        70%
+Experience    20%
+Education     10%
+
+=====================================
+
+Evaluation
+
+Accuracy             : 0.8625
+Precision            : 1.0000
+Recall               : 0.3529
+False Positive Rate  : 0.0000
+
+=====================================
+
+Model
+
+models/matching_model.pkl
+
+=====================================
+
+Status
+
+SUCCESS

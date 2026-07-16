@@ -1,0 +1,81 @@
+student_id,student_name,job_id,company,role,match_score,matched_skills,explanation
+S001,Amar,J001,TCS,Python Developer,100.0,"git, python, sql","Matched Skills: git, python, sql | Experience requirement satisfied | Education matched"
+S002,Rahul,J002,Infosys,Java Developer,100.0,"java, mysql, spring","Matched Skills: java, mysql, spring | Experience requirement satisfied | Education matched"
+S005,Neha,J004,Accenture,Frontend Developer,100.0,"css, html, javascript, react","Matched Skills: css, html, javascript, react | Experience requirement satisfied | Education matched"
+S006,Rohan,J006,IBM,Backend Developer,100.0,"flask, python, sqlite","Matched Skills: flask, python, sqlite | Experience requirement satisfied | Education matched"
+S007,Sneha,J003,Wipro,ML Engineer,90.0,"machine learning, python, scikit-learn","Matched Skills: machine learning, python, scikit-learn | Experience requirement satisfied | Education mismatch"
+S001,Amar,J007,Capgemini,AI Engineer,80.0,"git, machine learning, python","Matched Skills: git, machine learning, python | Experience below requirement | Education matched"
+S010,Vikram,J007,Capgemini,AI Engineer,76.67,"git, python","Matched Skills: git, python | Experience requirement satisfied | Education matched"
+S001,Amar,J005,Cognizant,Data Analyst,76.67,"python, sql","Matched Skills: python, sql | Experience requirement satisfied | Education matched"
+S010,Vikram,J001,TCS,Python Developer,76.67,"git, python","Matched Skills: git, python | Experience requirement satisfied | Education matched"
+S007,Sneha,J007,Capgemini,AI Engineer,66.67,"machine learning, python","Matched Skills: machine learning, python | Experience requirement satisfied | Education mismatch"
+S009,Pooja,J005,Cognizant,Data Analyst,66.67,"excel, sql","Matched Skills: excel, sql | Experience requirement satisfied | Education mismatch"
+S001,Amar,J008,HCL,Full Stack Developer,56.67,"python, sql","Matched Skills: python, sql | Experience below requirement | Education matched"
+S001,Amar,J003,Wipro,ML Engineer,56.67,"machine learning, python","Matched Skills: machine learning, python | Experience below requirement | Education matched"
+S003,Priya,J001,TCS,Python Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S001,Amar,J006,IBM,Backend Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S004,Amit,J008,HCL,Full Stack Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S008,Karan,J001,TCS,Python Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S008,Karan,J002,Infosys,Java Developer,53.33,java,Matched Skills: java | Experience requirement satisfied | Education matched
+S008,Karan,J003,Wipro,ML Engineer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S010,Vikram,J005,Cognizant,Data Analyst,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S010,Vikram,J003,Wipro,ML Engineer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S010,Vikram,J006,IBM,Backend Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S010,Vikram,J008,HCL,Full Stack Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S008,Karan,J008,HCL,Full Stack Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S008,Karan,J007,Capgemini,AI Engineer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S006,Rohan,J001,TCS,Python Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S004,Amit,J003,Wipro,ML Engineer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S003,Priya,J005,Cognizant,Data Analyst,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S004,Amit,J005,Cognizant,Data Analyst,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S004,Amit,J006,IBM,Backend Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S003,Priya,J006,IBM,Backend Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S004,Amit,J007,Capgemini,AI Engineer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S006,Rohan,J005,Cognizant,Data Analyst,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S008,Karan,J006,IBM,Backend Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S008,Karan,J005,Cognizant,Data Analyst,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S004,Amit,J001,TCS,Python Developer,53.33,python,Matched Skills: python | Experience requirement satisfied | Education matched
+S007,Sneha,J006,IBM,Backend Developer,43.33,python,Matched Skills: python | Experience requirement satisfied | Education mismatch
+S007,Sneha,J005,Cognizant,Data Analyst,43.33,python,Matched Skills: python | Experience requirement satisfied | Education mismatch
+S007,Sneha,J001,TCS,Python Developer,43.33,python,Matched Skills: python | Experience requirement satisfied | Education mismatch
+S009,Pooja,J008,HCL,Full Stack Developer,43.33,sql,Matched Skills: sql | Experience requirement satisfied | Education mismatch
+S007,Sneha,J008,HCL,Full Stack Developer,43.33,python,Matched Skills: python | Experience requirement satisfied | Education mismatch
+S009,Pooja,J001,TCS,Python Developer,43.33,sql,Matched Skills: sql | Experience requirement satisfied | Education mismatch
+S006,Rohan,J007,Capgemini,AI Engineer,33.33,python,Matched Skills: python | Experience below requirement | Education matched
+S003,Priya,J003,Wipro,ML Engineer,33.33,python,Matched Skills: python | Experience below requirement | Education matched
+S003,Priya,J007,Capgemini,AI Engineer,33.33,python,Matched Skills: python | Experience below requirement | Education matched
+S003,Priya,J008,HCL,Full Stack Developer,33.33,python,Matched Skills: python | Experience below requirement | Education matched
+S005,Neha,J008,HCL,Full Stack Developer,33.33,react,Matched Skills: react | Experience below requirement | Education matched
+S006,Rohan,J003,Wipro,ML Engineer,33.33,python,Matched Skills: python | Experience below requirement | Education matched
+S006,Rohan,J008,HCL,Full Stack Developer,33.33,python,Matched Skills: python | Experience below requirement | Education matched
+S010,Vikram,J002,Infosys,Java Developer,30.0,,Experience requirement satisfied | Education matched
+S002,Rahul,J006,IBM,Backend Developer,30.0,,Experience requirement satisfied | Education matched
+S002,Rahul,J007,Capgemini,AI Engineer,30.0,,Experience requirement satisfied | Education matched
+S002,Rahul,J004,Accenture,Frontend Developer,30.0,,Experience requirement satisfied | Education matched
+S002,Rahul,J003,Wipro,ML Engineer,30.0,,Experience requirement satisfied | Education matched
+S002,Rahul,J001,TCS,Python Developer,30.0,,Experience requirement satisfied | Education matched
+S002,Rahul,J005,Cognizant,Data Analyst,30.0,,Experience requirement satisfied | Education matched
+S001,Amar,J004,Accenture,Frontend Developer,30.0,,Experience requirement satisfied | Education matched
+S002,Rahul,J008,HCL,Full Stack Developer,30.0,,Experience requirement satisfied | Education matched
+S004,Amit,J002,Infosys,Java Developer,30.0,,Experience requirement satisfied | Education matched
+S005,Neha,J001,TCS,Python Developer,30.0,,Experience requirement satisfied | Education matched
+S004,Amit,J004,Accenture,Frontend Developer,30.0,,Experience requirement satisfied | Education matched
+S003,Priya,J004,Accenture,Frontend Developer,30.0,,Experience requirement satisfied | Education matched
+S005,Neha,J005,Cognizant,Data Analyst,30.0,,Experience requirement satisfied | Education matched
+S006,Rohan,J004,Accenture,Frontend Developer,30.0,,Experience requirement satisfied | Education matched
+S008,Karan,J004,Accenture,Frontend Developer,30.0,,Experience requirement satisfied | Education matched
+S005,Neha,J006,IBM,Backend Developer,30.0,,Experience requirement satisfied | Education matched
+S010,Vikram,J004,Accenture,Frontend Developer,30.0,,Experience requirement satisfied | Education matched
+S009,Pooja,J003,Wipro,ML Engineer,20.0,,Experience requirement satisfied | Education mismatch
+S009,Pooja,J002,Infosys,Java Developer,20.0,,Experience requirement satisfied | Education mismatch
+S007,Sneha,J002,Infosys,Java Developer,20.0,,Experience requirement satisfied | Education mismatch
+S007,Sneha,J004,Accenture,Frontend Developer,20.0,,Experience requirement satisfied | Education mismatch
+S009,Pooja,J007,Capgemini,AI Engineer,20.0,,Experience requirement satisfied | Education mismatch
+S009,Pooja,J004,Accenture,Frontend Developer,20.0,,Experience requirement satisfied | Education mismatch
+S009,Pooja,J006,IBM,Backend Developer,20.0,,Experience requirement satisfied | Education mismatch
+S001,Amar,J002,Infosys,Java Developer,10.0,,Experience below requirement | Education matched
+S006,Rohan,J002,Infosys,Java Developer,10.0,,Experience below requirement | Education matched
+S003,Priya,J002,Infosys,Java Developer,10.0,,Experience below requirement | Education matched
+S005,Neha,J002,Infosys,Java Developer,10.0,,Experience below requirement | Education matched
+S005,Neha,J003,Wipro,ML Engineer,10.0,,Experience below requirement | Education matched
+S005,Neha,J007,Capgemini,AI Engineer,10.0,,Experience below requirement | Education matched

@@ -1,0 +1,81 @@
+student_id,student_name,job_id,company,role,match_score,matched_skills
+S001,Amar,J001,TCS,Python Developer,100.0,"python, git, sql"
+S001,Amar,J007,Capgemini,AI Engineer,100.0,"python, git, machine learning"
+S002,Rahul,J002,Infosys,Java Developer,100.0,"spring, mysql, java"
+S006,Rohan,J006,IBM,Backend Developer,100.0,"python, flask, sqlite"
+S005,Neha,J004,Accenture,Frontend Developer,100.0,"javascript, html, css, react"
+S007,Sneha,J003,Wipro,ML Engineer,100.0,"python, machine learning, scikit-learn"
+S001,Amar,J008,HCL,Full Stack Developer,66.67,"python, sql"
+S001,Amar,J005,Cognizant,Data Analyst,66.67,"python, sql"
+S007,Sneha,J007,Capgemini,AI Engineer,66.67,"python, machine learning"
+S010,Vikram,J007,Capgemini,AI Engineer,66.67,"python, git"
+S010,Vikram,J001,TCS,Python Developer,66.67,"python, git"
+S009,Pooja,J005,Cognizant,Data Analyst,66.67,"excel, sql"
+S001,Amar,J003,Wipro,ML Engineer,66.67,"python, machine learning"
+S003,Priya,J001,TCS,Python Developer,33.33,python
+S001,Amar,J006,IBM,Backend Developer,33.33,python
+S004,Amit,J007,Capgemini,AI Engineer,33.33,python
+S010,Vikram,J008,HCL,Full Stack Developer,33.33,python
+S010,Vikram,J005,Cognizant,Data Analyst,33.33,python
+S009,Pooja,J008,HCL,Full Stack Developer,33.33,sql
+S009,Pooja,J001,TCS,Python Developer,33.33,sql
+S010,Vikram,J003,Wipro,ML Engineer,33.33,python
+S010,Vikram,J006,IBM,Backend Developer,33.33,python
+S008,Karan,J002,Infosys,Java Developer,33.33,java
+S008,Karan,J001,TCS,Python Developer,33.33,python
+S008,Karan,J008,HCL,Full Stack Developer,33.33,python
+S004,Amit,J008,HCL,Full Stack Developer,33.33,python
+S004,Amit,J006,IBM,Backend Developer,33.33,python
+S003,Priya,J003,Wipro,ML Engineer,33.33,python
+S003,Priya,J007,Capgemini,AI Engineer,33.33,python
+S003,Priya,J008,HCL,Full Stack Developer,33.33,python
+S003,Priya,J006,IBM,Backend Developer,33.33,python
+S003,Priya,J005,Cognizant,Data Analyst,33.33,python
+S006,Rohan,J003,Wipro,ML Engineer,33.33,python
+S006,Rohan,J005,Cognizant,Data Analyst,33.33,python
+S006,Rohan,J001,TCS,Python Developer,33.33,python
+S006,Rohan,J007,Capgemini,AI Engineer,33.33,python
+S008,Karan,J005,Cognizant,Data Analyst,33.33,python
+S008,Karan,J003,Wipro,ML Engineer,33.33,python
+S008,Karan,J006,IBM,Backend Developer,33.33,python
+S008,Karan,J007,Capgemini,AI Engineer,33.33,python
+S007,Sneha,J001,TCS,Python Developer,33.33,python
+S007,Sneha,J005,Cognizant,Data Analyst,33.33,python
+S007,Sneha,J006,IBM,Backend Developer,33.33,python
+S004,Amit,J005,Cognizant,Data Analyst,33.33,python
+S005,Neha,J008,HCL,Full Stack Developer,33.33,react
+S006,Rohan,J008,HCL,Full Stack Developer,33.33,python
+S004,Amit,J003,Wipro,ML Engineer,33.33,python
+S004,Amit,J001,TCS,Python Developer,33.33,python
+S007,Sneha,J008,HCL,Full Stack Developer,33.33,python
+S002,Rahul,J008,HCL,Full Stack Developer,0.0,
+S002,Rahul,J006,IBM,Backend Developer,0.0,
+S002,Rahul,J005,Cognizant,Data Analyst,0.0,
+S002,Rahul,J004,Accenture,Frontend Developer,0.0,
+S002,Rahul,J003,Wipro,ML Engineer,0.0,
+S002,Rahul,J001,TCS,Python Developer,0.0,
+S001,Amar,J002,Infosys,Java Developer,0.0,
+S001,Amar,J004,Accenture,Frontend Developer,0.0,
+S002,Rahul,J007,Capgemini,AI Engineer,0.0,
+S004,Amit,J004,Accenture,Frontend Developer,0.0,
+S004,Amit,J002,Infosys,Java Developer,0.0,
+S003,Priya,J002,Infosys,Java Developer,0.0,
+S003,Priya,J004,Accenture,Frontend Developer,0.0,
+S005,Neha,J006,IBM,Backend Developer,0.0,
+S005,Neha,J007,Capgemini,AI Engineer,0.0,
+S006,Rohan,J002,Infosys,Java Developer,0.0,
+S006,Rohan,J004,Accenture,Frontend Developer,0.0,
+S005,Neha,J002,Infosys,Java Developer,0.0,
+S005,Neha,J001,TCS,Python Developer,0.0,
+S005,Neha,J003,Wipro,ML Engineer,0.0,
+S005,Neha,J005,Cognizant,Data Analyst,0.0,
+S007,Sneha,J004,Accenture,Frontend Developer,0.0,
+S007,Sneha,J002,Infosys,Java Developer,0.0,
+S008,Karan,J004,Accenture,Frontend Developer,0.0,
+S009,Pooja,J007,Capgemini,AI Engineer,0.0,
+S009,Pooja,J003,Wipro,ML Engineer,0.0,
+S009,Pooja,J004,Accenture,Frontend Developer,0.0,
+S009,Pooja,J002,Infosys,Java Developer,0.0,
+S009,Pooja,J006,IBM,Backend Developer,0.0,
+S010,Vikram,J004,Accenture,Frontend Developer,0.0,
+S010,Vikram,J002,Infosys,Java Developer,0.0,
